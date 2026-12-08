@@ -1,0 +1,60 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "good evening"],
+      "responses": ["Hello! How can I help you?", "Hey! Nice to meet you.", "Hi there! What would you like to know?"]
+    },
+    {
+      "tag": "programming",
+      "patterns": ["tell me about programming", "what is coding", "I want to learn coding", "explain programming"],
+      "responses": ["Programming means writing instructions for computers.", "Coding is used to develop software, websites and applications."]
+    },
+    {
+      "tag": "python",
+      "patterns": ["what is python", "tell me about python", "I want to learn python", "explain python"],
+      "responses": ["Python is a high-level, interpreted programming language known for its simple syntax.", "Python is widely used in AI, machine learning, data science and web development."]
+    },
+    {
+      "tag": "java",
+      "patterns": ["what is java", "tell me about java", "explain java", "I want to learn java"],
+      "responses": ["Java is an object-oriented programming language used to build many types of applications.", "Java runs on the Java Virtual Machine, which helps make it platform-independent."]
+    },
+    {
+      "tag": "artificial_intelligence",
+      "patterns": ["what is artificial intelligence", "explain ai", "tell me about ai", "what is AI"],
+      "responses": ["Artificial Intelligence enables machines to perform tasks that normally require human intelligence.", "AI is used in areas such as robotics, healthcare, education and chatbots."]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": ["what is machine learning", "explain machine learning", "tell me about ml", "how does machine learning work"],
+      "responses": ["Machine Learning is a branch of AI that allows computers to learn patterns from data.", "Machine Learning models use data to make predictions or decisions."]
+    },
+    {
+      "tag": "education",
+      "patterns": ["tell me about education", "how can I study better", "I have exams", "give me study tips"],
+      "responses": ["Try studying in focused sessions and take short breaks.", "Divide your syllabus into smaller topics and revise regularly."]
+    },
+    {
+      "tag": "hobbies",
+      "patterns": ["what are hobbies", "I like music", "I enjoy movies", "I like games", "tell me about hobbies"],
+      "responses": ["Hobbies are activities we enjoy in our free time.", "That's interesting! What kind of hobbies do you enjoy?"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help me", "what can you do", "what can I ask", "show help"],
+      "responses": ["You can ask me about programming, Python, Java, AI, machine learning, education and hobbies."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thank you", "thanks", "thank you so much", "thanks for helping"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime!"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "talk to you later"],
+      "responses": ["Goodbye! Have a wonderful day.", "See you later!"]
+    }
+  ]
+}

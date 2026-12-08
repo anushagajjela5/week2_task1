@@ -1,0 +1,22 @@
+[
+    {
+        "time": "2026-12-08 18:53:31",
+        "user": "hi",
+        "bot": "Hey! Nice to meet you."
+    },
+    {
+        "time": "2026-12-08 18:53:37",
+        "user": "my name is anusha",
+        "bot": "Sorry, I couldn't understand that. You can ask me about programming, AI, education or hobbies."
+    },
+    {
+        "time": "2026-12-08 18:53:40",
+        "user": "math",
+        "bot": "Sorry, I couldn't understand that. You can ask me about programming, AI, education or hobbies."
+    },
+    {
+        "time": "2026-12-08 18:53:43",
+        "user": "python",
+        "bot": "Python is widely used in AI, machine learning, data science and web development."
+    }
+]
